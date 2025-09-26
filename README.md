@@ -41,3 +41,5 @@ Clone o repositório e rode o arquivo `tripcalc.py`:
 git clone https://github.com/HenriqueProgramador/tripcalc.git
 cd tripcalc
 python tripcalc.py
+```
+Desenvolvido por Henrique Barcelos
